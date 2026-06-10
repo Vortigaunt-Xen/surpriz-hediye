@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 Sana Bir Sürprizim Var!</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            background-color: #f4f4f9;
+            margin-top: 10vh;
+        }
+
+        /* Yem (Kandırıcı Kısım) Tasarımı */
+        #tuzak-ekrani {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            display: inline-block;
+            max-width: 500px;
+        }
+
+        #tuzak-ekrani h1 {
+            color: #ffaa00;
+            margin-bottom: 10px;
+        }
+
+        #tuzak-ekrani p {
+            font-size: 18px;
+            color: #333;
+        }
+
+        .btn-kandirici {
+            background-color: #ff3333;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+            animation: pulse 1.5s infinite; /* Butona yanıp sönme/büyüme efekti verir */
+        }
+
+        .btn-kandirici:hover {
+            background-color: #cc0000;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Gerçekler (Eğitim Kısmı) Tasarımı */
+        #gercek-ekrani {
+            display: none; /* Başlangıçta gizli */
+            background-color: #ffe6e6;
+            padding: 40px;
+            border: 3px solid #ff3333;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(255,0,0,0.3);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        #gercek-ekrani h1 {
+            color: #cc0000;
+            font-size: 32px;
+        }
+
+        #gercek-ekrani p {
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: left;
+            color: #333;
+        }
+
+        .veri-kutusu {
+            background-color: #fff;
+            padding: 15px;
+            border-left: 5px solid #cc0000;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="tuzak-ekrani">
+        <h1>🤫 Sana Küçük Bir Sürprizim Var...</h1>
+        <p>Senin için çok özel bir şey hazırladım. Ne olduğunu merak ediyorsan hemen bakmalısın!</p>
+        <p>Aşağıdaki butona tıklayarak sürprizi açabilirsin.</p>
+        <button class="btn-kandirici" onclick="gercegiGoster()">Sürprizi Görmek İçin Tıkla!</button>
+    </div>
+
+    <div id="gercek-ekrani">
+        <h1>🚨 KANDIRILDINIZ! 🚨</h1>
+        <p>Şu an cihazınıza bir virüs bulaşabilirdi veya tüm şifreleriniz çalınabilirdi. Neyse ki bu sadece siber güvenliği öğrenmeniz için bir simülasyon!</p>
+        
+        <div class="veri-kutusu">
+            <strong>❌ Anlık Hisler (Öznel Veri):</strong> "Acaba bana ne sürpriz hazırladı? Hemen görmeliyim!" diyerek merak duygunuza yenik düştünüz ve gönderene güvendiniz.
+        </div>
+
+        <div class="veri-kutusu">
+            <strong>📊 Siber Güvenlik Gerçeği (Teorik Veri):</strong> Siber saldırganlar genellikle "sürpriz", "hediye" veya "acil" gibi kelimeler kullanarak merak duygunuzu tetiklerler. Arkadaşınızdan veya tanıdığınız birinden gelse bile, nereye gideceği belli olmayan "ucu açık" linklerin büyük bir kısmı hesapları ele geçirilmiş kişilerden gelen oltalama (phishing) tuzaklarıdır.
+        </div>
+
+        <div class="veri-kutusu">
+            <strong>👥 Çevrenize Sorun (Deneysel Veri):</strong> Sosyal medyada veya mesajlaşma uygulamalarında "Şuna inanamayacaksın, hemen tıkla!" şeklindeki ucu açık mesajlara tıklayıp hesabını çaldıran tanıdıklarınız muhakkak vardır.
+        </div>
+
+        <p style="text-align: center; font-weight: bold; margin-top: 20px; color: #cc0000;">
+            DERS: Dijital dünyada anlık merakınıza değil, mantığınıza dayalı kararlar vermelisiniz! Güvendiğiniz birinden gelse bile tıklamadan önce bir saniye durun ve linkin ne olduğunu sorgulayın.
+        </p>
+    </div>
+
+    <script>
+        // Butona tıklandığında tuzağı gizleyip, gerçeği gösteren fonksiyon
+        function gercegiGoster() {
+            document.getElementById('tuzak-ekrani').style.display = 'none';
+            document.getElementById('gercek-ekrani').style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
